@@ -1,4 +1,4 @@
-# Welcome to the Zombie Hunter WIKI!
+# Welcome to the Zombie Hunter Wiki!
 
 ### Running
 ### Playing
